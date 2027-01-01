@@ -1,0 +1,16 @@
+Edinburgh Through the Lens — w1379
+https://github.com/w1379/Edinburgh-Through-the-Lens
+
+本目录复用的数据与素材来源及许可（详见同目录 LICENSE / THIRD_PARTY.md / README.md）：
+- 原创代码与文档文字：MIT License（LICENSE）
+- 原创模型、场景设计、渲染静帧与短片：CC BY 4.0
+  https://creativecommons.org/licenses/by/4.0/
+- survey/town.osm：© OpenStreetMap contributors，ODbL 1.0
+  https://www.openstreetmap.org/copyright
+- survey/nt27se_50cm_dsm_phase5.npy / dtm：Scottish Public Sector LiDAR, NT27SE, 0.5m
+  Contains Scottish Government data © Crown copyright, Open Government Licence v3.0
+  https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+- gallery/*.webp：CC BY 4.0，源自上述仓库 docs/gallery/
+
+修改说明：从 OSM 与 50cm LiDAR 提取道路/建筑轮廓/高程，转译为本地 WebGL 城市场景数据；
+静态渲染图用于游戏加载与背景展示。署名不构成原作者对本次使用的背书。

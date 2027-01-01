@@ -1,0 +1,7 @@
+.workbuddy/
+*.bak*
+chrome-profile-*/
+*.out
+*.tmp
+.DS_Store
+Thumbs.db
